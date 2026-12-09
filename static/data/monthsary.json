@@ -152,6 +152,23 @@
         ],
         "sign": "Mahal na mahal kita. Sobra. Umaapaw Alliah Edricah Hisita Jangas (Arellano. Siyempre naman. hehe) ♡"
       }
+    },
+    "14": {
+      "letter": {
+        "salutation": "Mahal ko,",
+        "titleLines": ["Happy 14th", "Monthsary!"],
+        "paragraphs": [
+          "Kung hindi parin tayo nag uusap hanggang ngayon",
+          "Gusto ko lang malaman mo na mahal na mahal parin kita",
+          "Pasensya na talaga sa ginawa ko. Pagsisikapan ko na di na mauulit at mas makikinig sa sinasabi mo.",
+          "Alam ko rin naman na masama pakiramdam mo. Nag aalala ako sayo. Kahit na alam kong kaya mo sarili mo",
+          "Kung di man tayo makapag celebrate ngayon ng magkasama, lagi mong tatandaan na mahal na mahal kita.",
+          "Palagi padin kita pinagdadasal at lagi kong iniisip kung kumusta ka.",
+          { "aside": "Hindi magbabago yun." },
+          "Nawa mabasa mo parin to. Sobrang namimiss na kita."
+        ],
+        "sign": "Mahal na mahal parin kita. Sobra. Umaapaw."
+      }
     }
   }
 }
